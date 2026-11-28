@@ -4,6 +4,14 @@
     "items": [
       {
         "type": "Publication",
+        "htmltext": "My solo-authored article <a href='https://doi.org/10.1177/23294965261509512' target='_blank'>&ldquo;From Perk to Norm: The Diffusion of Remote Work and the Divergence of Its Satisfaction and Pay&rdquo;</a> is now published in <em>Social Currents</em>. Replication code and all tables and figures are available on <a href='https://github.com/warisfaizi/from-perk-to-norm-replication' target='_blank'>GitHub</a>."
+      },
+      {
+        "type": "Talk",
+        "htmltext": "&ldquo;From Perk to Norm&rdquo; was accepted as a poster for the <em>Population Association of America</em> 2027 Annual Meeting in Seattle (March 31 to April 3, 2027)."
+      },
+      {
+        "type": "Publication",
         "htmltext": "My solo-authored article &ldquo;From Perk to Norm: The Diffusion of Remote Work and the Divergence of Its Satisfaction and Pay&rdquo; has been accepted for publication in <em>Social Currents</em>."
       },
       {

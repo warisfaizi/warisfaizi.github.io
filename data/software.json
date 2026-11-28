@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "title": "From Perk to Norm: replication materials",
+    "description": "R code that reproduces all tables and figures in Faizi (2026), Social Currents, with the outputs.",
+    "href": "https://github.com/warisfaizi/from-perk-to-norm-replication"
+  }
+]

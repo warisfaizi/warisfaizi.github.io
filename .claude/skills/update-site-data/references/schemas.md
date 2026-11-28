@@ -59,7 +59,8 @@ Array, newest first. Rendered by `js/publications.js` (via `Site.paperCard`).
 ```
 
 - `year` is a string and renders in the left-hand column.
-- Optional: `pdfPath`, `bibPath` (links only render when present). `url` adds a "Link" item.
+- Optional: `pdfPath`, `bibPath`, `codeUrl` (links only render when present). `url` adds a "Link"
+  item; `codeUrl` adds a "Replication code" item pointing at the paper's code repository.
 - The site owner's name is emphasized automatically (`Site.SELF`).
 
 ## data/revise_resubmit.json — manuscripts invited to revise and resubmit
@@ -197,10 +198,19 @@ in the order the groups first appear.
 
 - Optional: `group` (ungrouped entries render with no subheading), `code`, `description`.
 
-## data/software.json — software and tools
+## data/software.json — replication materials
 
-Array, rendered by `js/software.js`. Currently empty (`[]`) and not included on any page; to bring
-it back, add a `<section>` with a `software-container` and the script tag to a page.
+Array, rendered by `js/software.js` as the **Replication Materials** section on `research.html`.
+
+```json
+{
+  "title": "From Perk to Norm: replication materials",
+  "description": "R code that reproduces all tables and figures in Faizi (2026), Social Currents, with the outputs.",
+  "href": "https://github.com/warisfaizi/from-perk-to-norm-replication"
+}
+```
+
+- Optional: `description`, `href` (title renders as plain text without it).
 
 ## docs/ conventions
 

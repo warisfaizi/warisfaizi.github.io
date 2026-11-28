@@ -81,7 +81,7 @@ const Site = {
 
   /**
    * Render one paper row (shared by publications and working papers).
-   * Fields used: title, url, authors, publication, year, pdfPath, bibPath.
+   * Fields used: title, url, authors, publication, year, pdfPath, bibPath, codeUrl.
    */
   paperCard(paper) {
     const row = this.el("article", "paper");
@@ -109,6 +109,7 @@ const Site = {
     if (paper.url) add(paper.url, "Link");
     if (paper.pdfPath) add(paper.pdfPath, "PDF");
     if (paper.bibPath) add(paper.bibPath, "BibTeX");
+    if (paper.codeUrl) add(paper.codeUrl, "Replication code");
     if (links.childNodes.length) body.appendChild(links);
 
     row.appendChild(body);

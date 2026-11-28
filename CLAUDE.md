@@ -22,7 +22,7 @@ the profile links, and needs the same treatment.
 | Page | Sections | Data files |
 | --- | --- | --- |
 | `index.html` | Hero, About, Publications, Under Review & In Progress, News | `profile.json`, `publications.json`, the pipeline files, `news.json` |
-| `research.html` | Publications, Revise and Resubmit, Manuscripts Under Review, Manuscripts in Preparation, Works in Progress | `publications.json`, `revise_resubmit.json`, `working_papers.json`, `in_preparation.json`, `ongoing_projects.json` |
+| `research.html` | Publications, Revise and Resubmit, Manuscripts Under Review, Manuscripts in Preparation, Works in Progress, Replication Materials | `publications.json`, `revise_resubmit.json`, `working_papers.json`, `in_preparation.json`, `ongoing_projects.json`, `software.json` |
 | `cv.html` | Biography, full C.V. | `profile.json`, `cv.json` |
 | `talks.html` | Conference presentations | `talks.json` |
 | `teaching.html` | Courses (grouped) | `teaching.json` |
@@ -49,8 +49,9 @@ and `<footer class="site-footer">` that `js/chrome.js` fills, then `js/utils.js`
 | Talks | `data/talks.json` | `js/talks.js` |
 | Teaching | `data/teaching.json` | `js/teaching.js` |
 
-`data/software.json` and `js/software.js` ship with the template but no page renders them;
-add a section back if there is ever software to list.
+`data/software.json` / `js/software.js` render the **Replication Materials** section on
+`research.html` — one entry per replication repository. A paper's own card can also link its
+repository via `codeUrl` in `publications.json`.
 
 Schemas are documented in `.claude/skills/update-site-data/references/schemas.md`. If you change
 a schema or renderer, update that file in the same session.

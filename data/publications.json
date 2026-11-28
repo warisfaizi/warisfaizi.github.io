@@ -2,8 +2,11 @@
   {
     "title": "From Perk to Norm: The Diffusion of Remote Work and the Divergence of Its Satisfaction and Pay",
     "authors": "Waris Ahmad Faizi",
-    "publication": "Social Currents (forthcoming) — accepted November 2026",
-    "year": "2026"
+    "publication": "Social Currents, published online November 27, 2026",
+    "year": "2026",
+    "url": "https://doi.org/10.1177/23294965261509512",
+    "bibPath": "./docs/publications/2026_Faizi_PerkToNorm/cite.bib",
+    "codeUrl": "https://github.com/warisfaizi/from-perk-to-norm-replication"
   },
   {
     "title": "The Importance of Age Inequality for Intersectional Scholarship: The Case of the Workplace",
