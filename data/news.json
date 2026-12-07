@@ -3,6 +3,10 @@
     "year": "2026",
     "items": [
       {
+        "type": "Talk",
+        "htmltext": "My paper &ldquo;Formalization without Redistribution: Who Pays for Platform Workers&rsquo; Social Protection?&rdquo; was accepted for the <em>Labor and Employment Relations Association</em> 79th Annual Meeting (Baltimore, June 2027)."
+      },
+      {
         "type": "Publication",
         "htmltext": "My solo-authored article <a href='https://doi.org/10.1177/23294965261509512' target='_blank'>&ldquo;From Perk to Norm: The Diffusion of Remote Work and the Divergence of Its Satisfaction and Pay&rdquo;</a> is now published in <em>Social Currents</em>. Replication code and all tables and figures are available on <a href='https://github.com/warisfaizi/from-perk-to-norm-replication' target='_blank'>GitHub</a>."
       },
