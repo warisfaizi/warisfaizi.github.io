@@ -454,6 +454,25 @@
         "Dataism Laboratory for Quantitative Finance (DLQF), Virginia Tech",
         "Center for Humanities (CfH), Virginia Tech"
       ]
+    },
+    {
+      "heading": "ASA Sections",
+      "type": "tags",
+      "items": [
+        "Communication, Information Technologies, and Media Sociology (CITAMS)",
+        "Economic Sociology",
+        "Methodology",
+        "Organizations, Occupations, and Work",
+        "Labor and Labor Movements",
+        "Political Economy of the World-System"
+      ]
+    },
+    {
+      "heading": "SSSP Division",
+      "type": "tags",
+      "items": [
+        "Poverty, Class, and Inequality"
+      ]
     }
   ]
 }
