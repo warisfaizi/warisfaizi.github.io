@@ -64,10 +64,7 @@
         {
           "period": "2026 – present",
           "title": "Graduate Research Assistant",
-          "org": "Department of Sociology, Virginia Tech",
-          "bullets": [
-            "Project Manager, GRASS Project (social dimensions of regenerative grazing; mixed-methods interviews and surveys), USDA-NRCS–funded Virginia Tech–West Virginia University collaboration; PI: Dr. Liesel Ritchie"
-          ]
+          "org": "Department of Sociology, Virginia Tech"
         },
         {
           "period": "August 2026",
@@ -195,6 +192,13 @@
       "items": [
         {
           "period": "2026",
+          "title": "Nominee, AAAS/Science Program for Excellence in Science",
+          "bullets": [
+            "One of 12 graduate students nominated by the Dean of the Graduate School, Virginia Tech"
+          ]
+        },
+        {
+          "period": "2026",
           "title": "Dean's Graduate Scholar",
           "org": "College of Liberal Arts and Human Sciences, Virginia Tech",
           "bullets": [
@@ -298,6 +302,21 @@
       "heading": "Service",
       "type": "timeline",
       "items": [
+        {
+          "period": "2027",
+          "title": "Reviewer",
+          "org": "Academy of Management (AOM) 2027 Annual Meeting, Communication, Technology, and Organization (CTO) and Research Methods (RM) Divisions"
+        },
+        {
+          "period": "2026 – present",
+          "title": "Member, Michael Harrington Award Committee",
+          "org": "Poverty, Class, and Inequality Division, Society for the Study of Social Problems (SSSP)"
+        },
+        {
+          "period": "2026 – present",
+          "title": "Member, Communications Committee",
+          "org": "ASA Community Engaged Scholars and Teachers"
+        },
         {
           "period": "2026",
           "title": "Manuscript Reviewer",
@@ -429,6 +448,7 @@
         "Association for Humanist Sociology (AHS)",
         "Pacific Sociological Association (PSA)",
         "Mid-South Sociological Association (MSSA)",
+        "Labor and Employment Relations Association (LERA)",
         "Stanford Center on Poverty and Inequality (CPI), Stanford University",
         "Center for Future Work Places and Practices (CFWPP), Virginia Tech",
         "Dataism Laboratory for Quantitative Finance (DLQF), Virginia Tech",
